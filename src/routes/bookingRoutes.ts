@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { getRecords, createRecord, deleteRecord } from '../controllers/bookingController';
-import { Authorize } from '../middleware/authMiddleware';
+import { getRecords, createRecord, deleteRecord } from '../controllers/bookingController.js';
+import { Authorize } from '../middleware/authMiddleware.js';
 
 const routes = Router();
 routes.get('/', getRecords);
